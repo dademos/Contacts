@@ -85,6 +85,23 @@ mat-form-field {
   height: 4px;
 }
 
+.table-container {
+  width: 100%;
+  position: relative;
+  overflow-x: auto;
+}
+
+.cell-actions-container {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.paginator-spaced .mat-mdc-paginator-container {
+  padding-top: 8px;
+  row-gap: 4px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
